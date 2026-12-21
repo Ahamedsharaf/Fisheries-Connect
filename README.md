@@ -1,6 +1,28 @@
-# Bluenet · Coastal edition 2.0
+# BlueNet
 
-The Cloudflare edition of Bluenet, with an Explore gateway, a fishermen portal, a separate super admin login, dated CBSL fish-price comparisons, two coastal articles and an editable FAQ section. Authentication uses an application email/username and password. There is no Google sign-in or OAuth configuration.
+Coastal fisheries platform for seafood listings, orders, fisherman tools, and dated market-price reports.
+
+[Live site](https://bluenets.org/) · [Operator guide](docs/ADMIN-GUIDE.md) · [Price data](#price-data)
+
+## What BlueNet does
+
+| For | Tools |
+| --- | --- |
+| Buyers | Browse seafood and seller listings, compare published market prices, and place pickup or delivery orders where available |
+| Fishers | Maintain listings and photos, review orders, and track earnings and expenses |
+| Operators | Review members and listings, publish FAQs and reports, and manage support requests |
+
+## Local development
+
+Use Node.js 22.13 or newer. The commands below do **not** deploy.
+
+```sh
+npm ci
+npm test
+npm run build
+```
+
+Use [configuration notes](docs/CONFIGURATION.md) for Worker bindings and [the deployment guide](docs/DEPLOY-CLOUDFLARE.md) before touching a live installation.
 
 ## Update your existing Cloudflare deployment
 
